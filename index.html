@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pl"></html>
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+    .ebook h3 { color: #111 !important; }
+    :root{
+        --bg:#0b0f16;
+        --card:#0f1720;
+        --muted:#9aa6b2;
+        --accent:black;
+    }
+    body{
+        font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif !important;
+        background:linear-gradient(180deg,var(--bg),#071021) !important;
+        color:var(--muted) !important;
+    }
+    header{
+        background:linear-gradient(90deg,#071428,#0f1720) !important;
+        color:#e6f7ff !important;
+    }
+    nav{ background:transparent !important; }
+    .container{
+        background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+        border:1px solid rgba(255,255,255,0.04);
+        box-shadow:0 8px 30px rgba(2,6,23,0.6);
+    }
+    .ebook{
+        background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+        border:1px solid rgba(255,255,255,0.03);
+    }
+    .ebook h3{ color:#dfffe9; }
+    .price{ color:var(--accent); font-weight:700; }
+    .buy-btn{
+        background:linear-gradient(90deg,var(--accent),#00c89a);
+        box-shadow:0 6px 18px rgba(0,230,167,0.12);
+        border:none;
+    }
+    a{ color:#8ad6ff; }
+    </style>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Zbuduj Swój Komputer - Sklep z eBookami</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+        header { background: #222; color: #fff; padding: 1.5rem 0; text-align: center; }
+        nav { background: #444; padding: 0.5rem 0; text-align: center; }
+        nav a { color: #fff; margin: 0 1rem; text-decoration: none; }
+        .container { max-width: 900px; margin: 2rem auto; background: #fff; padding: 2rem; border-radius: 8px; }
+        .ebook-list { display: flex; flex-wrap: wrap; gap: 2rem; }
+        .ebook { background: #f9f9f9; border: 1px solid #ddd; border-radius: 6px; padding: 1rem; width: 260px; box-sizing: border-box; }
+        .ebook img { width: 100%; height: 180px; object-fit: cover; border-radius: 4px; }
+        .ebook h3 { margin: 0.5rem 0; }
+        .ebook p { font-size: 0.95rem; }
+        .price { color: #27ae60; font-weight: bold; }
+        .buy-btn { background: #27ae60; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; margin-top: 0.5rem; }
+        footer { text-align: center; padding: 1rem 0; background: #222; color: #fff; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="text-align:center;">Zbuduj Swój Komputer - Sklep z eBookami</h1>
+        <p style="text-align:center;">Naucz się samodzielnie składać komputer dzięki naszym eksperckim poradnikom!</p>
+    </header>
+    <style>
+    /* Wycentrowanie listy eBooków */
+    .ebook-list {
+        justify-content: center; /* centruje elementy w kontenerze flex */
+    }
+    /* Dodatkowe dopasowanie pojedynczych kart */
+    .ebook {
+        margin: 0;
+    }
+    </style>
+    <nav style="position: relative;">
+        <a href="#ebooks">eBooki</a>
+        <div style="display: inline-block; position: relative;">
+            <a href="#about" id="about-link">O nas</a>
+            <div id="about-dropdown" style="display:none; position:absolute; left:0; top:100%; background:#fff; color:#222; min-width:250px; box-shadow:0 2px 8px rgba(0,0,0,0.15); border-radius:6px; padding:1rem; z-index:10;">
+                <h2 style="margin-top:0;">O nas</h2>
+                <p>Jesteśmy pasjonatami komputerów, którzy chcą pomóc innym w nauce składania PC. Nasze eBooki są pisane przez ekspertów i przeznaczone dla osób na każdym poziomie zaawansowania.</p>
+            </div>
+        </div>
+        <div style="display: inline-block; position: relative;">
+            <a href="#contact" id="contact-link">Kontakt</a>
+            <div id="contact-dropdown" style="display:none; position:absolute; left:0; top:100%; background:#fff; color:#222; min-width:250px; box-shadow:0 2px 8px rgba(0,0,0,0.15); border-radius:6px; padding:1rem; z-index:10;">
+                <h2 style="margin-top:0;">Kontakt</h2>
+                <p>Masz pytania? Napisz do nas: informatykaebooki@gmail.com <a href="mailto:informatykaebooki@gmail.com"></a></p>
+            </div>
+        </div>
+    </nav>
+    <div class="container" id="ebooks">
+        <h2>Nasze eBooki</h2>
+        <div class="ebook-list">
+            <div class="ebook">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80" alt="Poradnik dla początkujących">
+                <h3>Poradnik dla Początkujących - Składanie Komputera</h3>
+                <p>Krok po kroku dla osób, które pierwszy raz składają komputer. Wybór części, bezpieczeństwo i podstawy montażu.</p>
+                <div class="price">19,99 zł</div>
+                <button class="buy-btn">Aby kupić skontaktuj sie z nami przez mail</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 Zbuduj Swój Komputer - Sklep z eBookami
+    </footer>
+    <script>
+        // Dropdown logic for "O nas"
+        const aboutLink = document.getElementById('about-link');
+        const aboutDropdown = document.getElementById('about-dropdown');
+        aboutLink.addEventListener('mouseenter', () => {
+            aboutDropdown.style.display = 'block';
+            aboutLink.style.color = 'purple';
+        });
+        aboutLink.addEventListener('mouseleave', () => {
+            setTimeout(() => {
+                if (!aboutDropdown.matches(':hover')) {
+                    aboutDropdown.style.display = 'none';
+                    aboutLink.style.color = '';
+                }
+            }, 100);
+        });
+        aboutDropdown.addEventListener('mouseleave', () => {
+            aboutDropdown.style.display = 'none';
+            aboutLink.style.color = '';
+        });
+        aboutDropdown.addEventListener('mouseenter', () => {
+            aboutDropdown.style.display = 'block';
+            aboutLink.style.color = 'purple';
+        });
+
+        // Dropdown logic for "Kontakt"
+        const contactLink = document.getElementById('contact-link');
+        const contactDropdown = document.getElementById('contact-dropdown');
+        contactLink.addEventListener('mouseenter', () => {
+            contactDropdown.style.display = 'block';
+            contactLink.style.color = 'purple';
+        });
+        contactLink.addEventListener('mouseleave', () => {
+            setTimeout(() => {
+                if (!contactDropdown.matches(':hover')) {
+                    contactDropdown.style.display = 'none';
+                    contactLink.style.color = '';
+                }
+            }, 100);
+        });
+        contactDropdown.addEventListener('mouseleave', () => {
+            contactDropdown.style.display = 'none';
+            contactLink.style.color = '';
+        });
+        contactDropdown.addEventListener('mouseenter', () => {
+            contactDropdown.style.display = 'block';
+            contactLink.style.color = 'purple';
+        });
+    </script>
+</body>
+</html>
